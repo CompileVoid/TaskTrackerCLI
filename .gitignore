@@ -1,0 +1,48 @@
+# Build directories
+/build/
+/out/
+/cmake-build-*/
+
+# CMake-generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+DartConfiguration.tcl
+Testing/
+Makefile
+build.ninja
+.ninja_deps
+.ninja_log
+compile_commands.json
+
+# Compiled binaries and debug information
+*.exe
+*.obj
+*.o
+*.lib
+*.a
+*.dll
+*.so
+*.dylib
+*.pdb
+*.ilk
+
+# IDE and editor settings
+/.idea/
+/.vs/
+/.vscode/
+/.clang-format
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Runtime data
+tasks.json
+tasks.json.tmp
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini
